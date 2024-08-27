@@ -1,5 +1,9 @@
 Welcome to the StackingPointsSystem wiki!!
 
+
+* Background job will update score every minutes
+* Calculate score test cases on ScoreCalculatorTests.cs
+
 # API
 
 ## [GET] /Leaderboard
@@ -48,6 +52,7 @@ Request body
   "banana": 1
 }
 ```
+
 
 # DB schema
 ![image](https://github.com/user-attachments/assets/f08ed411-4523-4342-8e86-05464d5c684d)
