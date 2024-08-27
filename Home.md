@@ -2,7 +2,8 @@ Welcome to the StackingPointsSystem wiki!!
 
 # API
 
-## [GET] /Leaderboard : Get top 300 most score users
+## [GET] /Leaderboard
+Description: Get top 300 most score users
 Response
 ```
 [
@@ -15,7 +16,8 @@ Response
 ]
 ```
 
-## [GET] /User/Assets?userId=1: Get user current assets
+## [GET] /User/Assets?userId=1 
+Description: Get user current assets
 Response
 ```
 {
@@ -26,7 +28,8 @@ Response
   }
 }
 ```
-## [Post] /User/Deposit?userId=1 : User deposit asset
+## [Post] /User/Deposit?userId=1 
+Description: User deposit asset
 Request body
 ```
 {
@@ -35,7 +38,8 @@ Request body
   "banana": 1
 }
 ```
-## [Post] /User/Withdraw?userId=1 : User withdraw asset
+## [Post] /User/Withdraw?userId=1 
+Description: User withdraw asset
 Request body
 ```
 {
